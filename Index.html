@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TheWebsiterss - AI Website Builder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">TheWebsiterss<span>.</span></div>
+        <div class="nav-tag">AI WEBSITE BUILDER</div>
+    </header>
+
+    <main>
+        <div class="tag">✦ YOUR AI WEBSITE STUDIO</div>
+
+        <h1>
+            Turn your ideas into
+            <span>beautiful websites.</span>
+        </h1>
+
+        <p class="subtitle">
+            Describe your dream website. Let AI bring your idea to life.
+        </p>
+
+        <div class="prompt-box">
+            <textarea id="prompt" placeholder="Describe the website you want to create..."></textarea>
+
+            <div class="prompt-bottom">
+                <span>✦ Be creative. Anything is possible.</span>
+                <button id="generateBtn" onclick="generateWebsite()">Generate ↗</button>
+            </div>
+        </div>
+
+        <section class="preview-section">
+            <h2>Website Preview</h2>
+            <p id="status">Waiting for your prompt</p>
+
+            <div id="preview">
+                <h3>Your creation starts here ✨</h3>
+            </div>
+
+            <button id="downloadBtn" onclick="downloadWebsite()" style="display:none;">
+                Download Website ↓
+            </button>
+        </section>
+    </main>
+
+    <footer>
+        TheWebsiterss. — Built with imagination and AI.
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
